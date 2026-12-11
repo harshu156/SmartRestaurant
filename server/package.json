@@ -1,0 +1,49 @@
+{
+  "name": "smart-restaurant-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Express + Prisma + Socket.IO backend for SmartRestaurant",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "db:ensure": "node src/utils/ensureDatabase.js",
+    "db:sync-url": "node src/utils/syncDatabaseUrl.js",
+    "db:verify": "node src/utils/verifyDb.js",
+    "owner:reset-password": "node src/utils/resetOwnerPassword.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy",
+    "backup": "node src/utils/backupRunner.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.2.1",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.5.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "csv-stringify": "^6.5.2",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0",
+    "node-cron": "^3.0.3",
+    "pdfkit": "^0.16.0",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "razorpay": "^2.9.5",
+    "socket.io": "^4.8.1",
+    "winston": "^3.17.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "prisma": "^6.2.1",
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.8"
+  }
+}
